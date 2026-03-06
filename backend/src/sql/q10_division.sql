@@ -1,0 +1,22 @@
+-- Q10: Division (hardcoded allowed)
+-- Business meaning:
+--   Countries affected by all selected disaster types.
+-- Runtime input:
+--   :selectedTypes (handled as validated list/binds by application layer)
+-- Oracle note:
+--   You can model division with NOT EXISTS + MINUS pattern.
+
+-- TODO: Replace with final Q10 division query.
+-- Pseudocode pattern:
+-- SELECT c.Name
+-- FROM Country c
+-- WHERE NOT EXISTS (
+--   (SELECT t.DisasterType FROM SelectedTypes t)
+--   MINUS
+--   (SELECT DISTINCT de.DisasterType
+--    FROM Affects a
+--    JOIN EventFootprint ef ON ef.FootprintID = a.FootprintID
+--    JOIN SituationUpdate su ON su.EventFootprintID = ef.FootprintID
+--    JOIN DisasterEvent de ON de.EventID = su.EventID
+--    WHERE a.CountryName = c.Name)
+-- );

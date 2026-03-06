@@ -1,0 +1,16 @@
+-- Q6: Join (non-hardcoded)
+-- Relations: DisasterEvent + SituationUpdate + Affects + ImpactStat (expand as needed)
+-- Runtime input:
+--   At least one user-provided filter in WHERE clause (e.g., country, date range, type).
+-- Notes:
+--   - This query must be distinct from other query categories.
+--   - Bind user inputs.
+
+-- TODO: Replace with final join query.
+-- SELECT de.EventID, de.EventName, su.Date, i.Casualties
+-- FROM DisasterEvent de
+-- JOIN SituationUpdate su ON su.EventID = de.EventID
+-- JOIN ImpactStat i ON i.ImpactID = su.ImpactStatID
+-- JOIN EventFootprint ef ON ef.FootprintID = su.EventFootprintID
+-- JOIN Affects a ON a.FootprintID = ef.FootprintID
+-- WHERE a.CountryName = :countryName;

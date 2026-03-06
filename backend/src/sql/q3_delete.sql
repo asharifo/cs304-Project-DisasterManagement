@@ -1,0 +1,12 @@
+-- Q3: Delete (non-hardcoded, cascade behavior)
+-- Target relation: DisasterEvent
+-- Required runtime params:
+--   :eventId
+-- Relations affected via cascade/dependent cleanup:
+--   SituationUpdate, disaster-specific update tables, ResponseAction, etc.
+-- Notes:
+--   - Demonstrate cascade-on-delete effect (or equivalent documented behavior).
+--   - Return verification info to user after delete.
+
+-- TODO: Replace with final delete statement(s).
+-- DELETE FROM DisasterEvent WHERE EventID = :eventId;

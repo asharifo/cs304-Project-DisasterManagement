@@ -1,0 +1,13 @@
+-- Q4: Selection (non-hardcoded)
+-- Target relation: SituationUpdate (or chosen relation)
+-- Runtime input:
+--   Dynamic condition groups with unlimited AND/OR combinations.
+-- Notes:
+--   - Build SQL server-side from a validated filter model (no raw SQL from client).
+--   - Respect AND/OR precedence rules.
+--   - Bind all user values.
+
+-- TODO: Replace with final dynamic selection query template.
+-- SELECT *
+-- FROM SituationUpdate
+-- WHERE <dynamic_predicate_from_validated_filters>;

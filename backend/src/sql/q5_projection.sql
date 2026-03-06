@@ -1,0 +1,12 @@
+-- Q5: Projection (non-hardcoded)
+-- Target relation: Country
+-- Runtime input:
+--   User-selected columns and user-selected output order.
+-- Notes:
+--   - Query must fetch only selected columns.
+--   - Column order must be applied in SQL SELECT list (not reordered client-side).
+--   - Validate selected columns against whitelist.
+
+-- TODO: Replace with final projection query template.
+-- SELECT <validated_column_list_in_user_order>
+-- FROM Country;

@@ -1,0 +1,12 @@
+-- Q7: Aggregation with GROUP BY (hardcoded allowed)
+-- Goal example: summarize event count and average severity by disaster type.
+-- Notes:
+--   - Must include aggregation and GROUP BY.
+
+-- TODO: Replace with final Q7 query.
+-- SELECT de.DisasterType,
+--        COUNT(DISTINCT de.EventID) AS event_count,
+--        AVG(su.Severity) AS avg_severity
+-- FROM DisasterEvent de
+-- JOIN SituationUpdate su ON su.EventID = de.EventID
+-- GROUP BY de.DisasterType;

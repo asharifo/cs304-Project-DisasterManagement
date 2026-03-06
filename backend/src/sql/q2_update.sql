@@ -1,0 +1,14 @@
+-- Q2: Update (non-hardcoded)
+-- Target relation: Country
+-- Required runtime params:
+--   :countryName (PK to choose tuple), plus any subset of non-PK attributes
+--   (Population, GDP, Latitude, Longitude, Capital, RegionName)
+-- Notes:
+--   - User can update any number of non-primary-key attributes.
+--   - At least one non-PK attribute has UNIQUE/FK semantics (Capital/RegionName).
+--   - Use bind variables and whitelist columns in dynamic SQL builder.
+
+-- TODO: Replace with final update statement built from validated column set.
+-- UPDATE Country
+-- SET Population = :population, GDP = :gdp
+-- WHERE Name = :countryName;

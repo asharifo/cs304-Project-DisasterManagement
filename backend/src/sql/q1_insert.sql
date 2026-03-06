@@ -1,0 +1,13 @@
+-- Q1: Insert (non-hardcoded)
+-- Target relation: SituationUpdate (contains foreign keys)
+-- Required runtime params:
+--   :eventId, :updateDate, :severity, :reliabilityRating, :isWorsening,
+--   :eventFootprintId, :impactStatId
+-- Relations involved: SituationUpdate, DisasterEvent, EventFootprint, ImpactStat
+-- Notes:
+--   - Handle missing FK values (reject with message or insert referenced row first).
+--   - Must be executed with bind variables.
+
+-- TODO: Replace with final insert statement(s).
+-- INSERT INTO SituationUpdate (...)
+-- VALUES (:eventId, :updateDate, :severity, :reliabilityRating, :isWorsening, :eventFootprintId, :impactStatId);

@@ -1,0 +1,19 @@
+-- Q9: Nested aggregation with GROUP BY (hardcoded allowed)
+-- Goal example: disaster type(s) with maximum average economic loss.
+-- Notes:
+--   - Must include nested aggregated subquery and GROUP BY.
+
+-- TODO: Replace with final Q9 query.
+-- SELECT de.DisasterType,
+--        AVG(i.EconomicLoss) AS avg_loss
+-- FROM DisasterEvent de
+-- JOIN SituationUpdate su ON su.EventID = de.EventID
+-- JOIN ImpactStat i ON i.ImpactID = su.ImpactStatID
+-- GROUP BY de.DisasterType
+-- HAVING AVG(i.EconomicLoss) >= ALL (
+--   SELECT AVG(i2.EconomicLoss)
+--   FROM DisasterEvent de2
+--   JOIN SituationUpdate su2 ON su2.EventID = de2.EventID
+--   JOIN ImpactStat i2 ON i2.ImpactID = su2.ImpactStatID
+--   GROUP BY de2.DisasterType
+-- );

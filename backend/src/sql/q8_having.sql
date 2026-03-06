@@ -1,0 +1,13 @@
+-- Q8: Aggregation with HAVING (hardcoded allowed)
+-- Goal example: countries with at least N distinct events.
+-- Notes:
+--   - Must include HAVING clause.
+
+-- TODO: Replace with final Q8 query.
+-- SELECT a.CountryName,
+--        COUNT(DISTINCT su.EventID) AS event_count
+-- FROM Affects a
+-- JOIN EventFootprint ef ON ef.FootprintID = a.FootprintID
+-- JOIN SituationUpdate su ON su.EventFootprintID = ef.FootprintID
+-- GROUP BY a.CountryName
+-- HAVING COUNT(DISTINCT su.EventID) >= 2;
